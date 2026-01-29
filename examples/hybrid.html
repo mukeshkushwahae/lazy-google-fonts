@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Lazy Google Fonts – Hybrid Mode</title>
+
+  <!-- Existing font -->
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+  />
+
+  <script src="../dist/lazy-google-fonts.min.js"></script>
+
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      padding: 40px;
+      min-height: 200vh; /* force scroll */
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Hybrid Mode</h1>
+  <p>
+    Fonts load when the page approaches the viewport.
+  </p>
+
+  <script>
+    LazyGoogleFonts.init({
+      mode: "hybrid",
+      // manualFonts: [
+      //   "https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+      // ],
+      builderFonts: [
+        {
+          family: "Poppins",
+          weights: [400, 600],
+          display: "swap"
+        }
+      ],
+      strategy: {
+        type: "viewport",
+        viewportMargin: "300px"
+      }
+    });
+  </script>
+
+</body>
+</html>

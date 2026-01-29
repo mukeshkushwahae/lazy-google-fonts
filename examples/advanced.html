@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Lazy Google Fonts – Advanced Configuration</title>
+
+  <script src="../dist/lazy-google-fonts.min.js"></script>
+
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      padding: 40px;
+      min-height: 150vh;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Advanced Configuration</h1>
+  <p>
+    This example demonstrates:
+    <ul>
+      <li>Builder mode</li>
+      <li>Viewport-based lazy loading</li>
+      <li>Cache enabled</li>
+      <li>Debug logging</li>
+    </ul>
+  </p>
+
+  <script>
+    LazyGoogleFonts.init({
+      mode: "builder",
+
+      builderFonts: [
+        {
+          family: "Poppins",
+          weights: [300, 400, 600],
+          display: "swap"
+        }
+      ],
+
+      strategy: {
+        type: "viewport",
+        viewportMargin: "400px",
+        // events: ["scroll", "click"]
+      },
+
+      cache: true,
+      cacheDays: 7,
+      debug: true
+    });
+  </script>
+
+</body>
+</html>

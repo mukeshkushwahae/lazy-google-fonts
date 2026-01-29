@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Lazy Google Fonts – Examples</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #f9fafb;
+      margin: 0;
+      padding: 40px;
+      color: #111827;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #4b5563;
+      margin-bottom: 30px;
+      line-height: 1.6;
+    }
+
+    .examples {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+      padding: 20px;
+      transition: box-shadow 0.2s ease, transform 0.2s ease;
+    }
+
+    .card:hover {
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+      transform: translateY(-2px);
+    }
+
+    .card h2 {
+      font-size: 1.1rem;
+      margin: 0 0 10px;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      margin-bottom: 15px;
+    }
+
+    .card a {
+      display: inline-block;
+      text-decoration: none;
+      color: #2563eb;
+      font-weight: 600;
+    }
+
+    footer {
+      margin-top: 50px;
+      font-size: 0.9rem;
+      color: #6b7280;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Lazy Google Fonts – Examples</h1>
+
+    <p>
+      This page provides a set of interactive examples demonstrating how
+      <strong>Lazy Google Fonts</strong> can be used in different scenarios.
+      Each example focuses on a specific loading strategy or configuration.
+    </p>
+
+    <div class="examples">
+
+      <div class="card">
+        <h2>Auto Detect</h2>
+        <p>
+          Detects existing Google Fonts already present in the page and
+          leaves them untouched for optimal performance.
+        </p>
+        <a href="https://mukeshkushwahae.github.io/lazy-google-fonts/examples/auto.html">View Demo →</a>
+      </div>
+
+      <div class="card">
+        <h2>Manual Mode</h2>
+        <p>
+          Loads Google Fonts using manually provided URLs,
+          giving developers full control.
+        </p>
+        <a href="https://mukeshkushwahae.github.io/lazy-google-fonts/examples/manual.html">View Demo →</a>
+      </div>
+
+      <div class="card">
+        <h2>Builder Mode</h2>
+        <p>
+          Generates Google Fonts URLs from structured configuration
+          (family, weights, display).
+        </p>
+        <a href="https://mukeshkushwahae.github.io/lazy-google-fonts/examples/builder.html">View Demo →</a>
+      </div>
+
+      <div class="card">
+        <h2>Hybrid Mode</h2>
+        <p>
+          Combines existing critical fonts with lazy-loaded
+          non-critical fonts for balanced performance.
+        </p>
+        <a href="https://mukeshkushwahae.github.io/lazy-google-fonts/examples/hybrid.html">View Demo →</a>
+      </div>
+
+      <div class="card">
+        <h2>Advanced Configuration</h2>
+        <p>
+          Demonstrates viewport-based loading, caching,
+          and debug logging for performance testing.
+        </p>
+        <a href="https://mukeshkushwahae.github.io/lazy-google-fonts/examples/advanced.html">View Demo →</a>
+      </div>
+
+    </div>
+
+    <footer>
+      <p>
+        Lazy Google Fonts · Pure JavaScript · MIT License<br />
+        Author: Mukesh Kushwaha
+      </p>
+    </footer>
+  </div>
+
+</body>
+</html>

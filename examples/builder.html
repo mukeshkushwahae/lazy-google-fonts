@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Lazy Google Fonts – Builder Mode</title>
+
+  <script src="../dist/lazy-google-fonts.min.js"></script>
+
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      padding: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Builder Mode</h1>
+  <p>
+    Fonts are generated using structured configuration instead of raw URLs.
+  </p>
+
+  <script>
+    LazyGoogleFonts.init({
+      mode: "builder",
+      builderFonts: [
+        {
+          family: "Poppins",
+          weights: [300, 400, 600],
+          display: "swap"
+        }
+      ]
+    });
+  </script>
+
+</body>
+</html>

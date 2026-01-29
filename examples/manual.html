@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Lazy Google Fonts – Manual Mode</title>
+
+  <script src="../dist/lazy-google-fonts.min.js"></script>
+
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      padding: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Manual Mode</h1>
+  <p>
+    Fonts are provided manually via configuration.
+  </p>
+
+  <script>
+    LazyGoogleFonts.init({
+      mode: "manual",
+      manualFonts: [
+        "https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      ]
+    });
+  </script>
+
+</body>
+</html>
